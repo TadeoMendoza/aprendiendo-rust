@@ -1,0 +1,18 @@
+[package]
+name = "nivel1"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "nivel1"
+path = "src/main.rs"
+
+[[bin]]
+name = "entradas_salidas"
+path = "src/entradas_salidas.rs"
+
+[[bin]]
+name = "adivinar_numero"
+path = "src/adivinar_numero.rs"
+[dependencies]
+rand = "0.10.5"
